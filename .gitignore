@@ -1,0 +1,16 @@
+# Python
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Database
+db.sqlite3
+*.log
+
+# Docker
+.docker-env
+
+# Django
+media/
+static/
